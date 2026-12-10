@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My makeup collection - My Personal Website</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+	<p id="template-link">
+		Original template: <a href="https://freewebsitetemplates.com/preview/tailorshopwebsitetemplate/index.html" target="_blank">Click here to see the original template</a>
+	</p>
+	<div id="header">
+		<div>
+			<ul>
+				<li class="current">
+					<a href="index.html">Eyes and lips products</a>
+				</li>
+				<li>
+					<a href="product.html">Base products</a>
+				</li>
+				<li>
+					<a href="services.html">Finishing products</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div id="my-widget">
+		<h2>Share your favorite product!</h2>
+		<p>What's your favorite makeup product from my collection?</p>
+		<input type="text" id="userInput" placeholder="The MAC lipstick">
+		<button onclick="showReply()">Submit</button>
+		<p id="reply"></p>
+	</div>
+
+	<div id="body">
+		<div class="wrap">
+			<h2 class="title">My makeup collection</h2>
+			<p class="intro">
+				My makeup collection consists only of the necessary products and shades I like and use daily. The main and most interesting products I own are the eyeshadow palette consisting of dark and muted colors, and the lip products which colors revolve around dark brown and burgundy.
+			</p>
+			<div class="big-item">
+				<img src="images/photo3.jpg" alt="Eyeshadow palette">
+				<p>Jeffree Star palette in shade Cremated.</p>
+			</div>
+			<div class="big-item">
+				<img src="images/photo2.jpg" alt="MAC lipstick">
+				<p>MAC lipstick in shade Film Noir.</p>
+			</div>
+			<div class="big-item">
+				<img src="images/photo4.jpg" alt="YSL lipstick">
+				<p>YSL lipstick in shade Candy Glaze 03.</p>
+			</div>
+		</div>
+		<div id="content">
+			<div class="wrap">
+				<h2 class="subtitle">The other products I use for eyes and lips</h2>
+				<p class="subtext">These help contour what the main products do.</p>
+				<div class="small-item">
+					<img src="images/photo5.jpg" alt="Canmake eyeliner">
+					<p>Canmake eyeliner in shade creamy touch liner 01 deep black</p>
+				</div>
+				<div class="small-item">
+					<img src="images/photo6.jpg" alt="Laka lip contour">
+					<p>Laka creamy matte lip contour in shade 14 Deep Current</p>
+				</div>
+				<div class="small-item">
+					<img src="images/photo1.jpg" alt="Pupa Vamp mascara">
+					<p>Pupa Vamp mascara in shade Extra Black</p>
+				</div>
+				<div class="small-item">
+					<img src="images/photo7.jpg" alt="Visee brow gel">
+					<p>Visee Brow Gel in shade translucent</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer">
+		<p class="footnote">
+			CIOTOIANU DIANA-TEODORA - Student ID: 25229019
+		</p>
+	</div>
+
+	<script>
+		alert("Welcome to my website about my makeup collection!");
+
+		function showReply() {
+			var text = document.getElementById("userInput").value;
+			if (text === "") {
+				document.getElementById("reply").innerHTML = "Please type something!";
+			} else {
+				document.getElementById("reply").innerHTML = text + " is my favorite too!";
+			}
+		}
+	</script>
+</body>
+</html>
