@@ -1,6 +1,6 @@
 /* Website template by freewebsitetemplates.com */
 body {
-	background: url(../images/bg-rock.jpg) repeat;
+	background: url(../images/blackbg.jpg) repeat;
 	color: #736e5f;
 	font-family: Arial, Helvetica, sans-serif;
 	font-size: 14px;
@@ -32,7 +32,7 @@ p a:hover,
 	color: #898066;
 }
 #header {
-	background: url(../images/bg-pattern.jpg) repeat;
+	background: url(../images/blackbg.jpg) repeat;
 	border-bottom: 1px solid #000000;
 	height: 139px;
 }
@@ -969,9 +969,3 @@ p a:hover,
 #footer p.footnote {
     color: #c9bb90;
     font-size: 14px;
-}
-
-/* About page */
-.about-block {
-    margin-top: 30px;
-}
