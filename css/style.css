@@ -888,13 +888,15 @@ p a:hover,
 
 /* 4. Page area */
 .wrap {
-    width: 930px;
+	width: 930px;
     margin: 0 auto;
     padding: 10px 0 30px 0;
     overflow: hidden;
     text-align: center;
     font-family: Georgia, "Times New Roman", serif;
     letter-spacing: 0.05em;
+    background-color: #2a1f24;
+    border-radius: 12px;
 }
 
 /* 5. Main text */
