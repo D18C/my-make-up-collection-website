@@ -81,7 +81,7 @@ p a:hover,
 	border-bottom: none;
 }
 #body {
-	background: url(../images/bg-content.jpg) repeat-x;
+	background-color: #1a1a1a;
 	width: 100%;
 }
 #body div#featured {
